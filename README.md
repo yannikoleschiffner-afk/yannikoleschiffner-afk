@@ -16,7 +16,7 @@ I am studying for an MSc in Finance at the National University of Singapore, aft
 </picture></a>
 </p>
 
-Preprint on Zenodo, DOI [10.5281/zenodo.25012846](https://doi.org/10.5281/zenodo.25012846); submitted for publication in December 2026. Solan and Vieille (2002) described the question as open. Lean code and checks: [quitting-games-lean](https://github.com/yannikoleschiffner-afk/quitting-games-lean).
+Preprint under review at SSRN, to appear at [ssrn.com/abstract=7807698](https://ssrn.com/abstract=7807698); submitted for publication in December 2026. Solan and Vieille (2002) described the question as open. Lean code and checks: [quitting-games-lean](https://github.com/yannikoleschiffner-afk/quitting-games-lean), archived on Zenodo, DOI [10.5281/zenodo.25012846](https://doi.org/10.5281/zenodo.25012846).
 
 <p>
 <a href="https://github.com/yannikoleschiffner-afk/uniform-equilibrium-lean"><picture>
@@ -25,7 +25,7 @@ Preprint on Zenodo, DOI [10.5281/zenodo.25012846](https://doi.org/10.5281/zenodo
 </picture></a>
 </p>
 
-Preprint on Zenodo, DOI [10.5281/zenodo.25130585](https://doi.org/10.5281/zenodo.25130585). Vieille (2000) settled the two-player case. Lean code and checks: [uniform-equilibrium-lean](https://github.com/yannikoleschiffner-afk/uniform-equilibrium-lean).
+Preprint under review at SSRN, to appear at [ssrn.com/abstract=7816902](https://ssrn.com/abstract=7816902). Vieille (2000) settled the two-player case. Lean code and checks: [uniform-equilibrium-lean](https://github.com/yannikoleschiffner-afk/uniform-equilibrium-lean), archived on Zenodo, DOI [10.5281/zenodo.25130585](https://doi.org/10.5281/zenodo.25130585).
 
 ## Finance and markets
 
